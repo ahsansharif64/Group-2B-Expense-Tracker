@@ -1,0 +1,12 @@
+test_anomaly (test_core.FinanceTests.test_anomaly) ... ok
+test_budget_exceeded (test_core.FinanceTests.test_budget_exceeded) ... ok
+test_budget_month_isolation (test_core.FinanceTests.test_budget_month_isolation) ... ok
+test_budget_warning (test_core.FinanceTests.test_budget_warning) ... ok
+test_cold_start (test_core.FinanceTests.test_cold_start) ... ok
+test_invalid (test_core.FinanceTests.test_invalid) ... ok
+test_recurrence (test_core.FinanceTests.test_recurrence) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.009s
+
+OK
